@@ -66,7 +66,7 @@
         <div class="max-w-5xl mx-auto text-center relative z-10">
             <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cardbg border border-bordercol text-xs sm:text-sm font-medium text-emerald-400 mb-6">
                 <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                Open Sponsorship Slots Available This Month
+                Flexible Performance Sponsorship Slots Open Now
             </div>
 
             <h2 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-tight mb-6">
@@ -74,15 +74,15 @@
             </h2>
 
             <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-8 leading-relaxed">
-                High-converting YouTube sponsorships for <strong>Forex Brokers, Binary Platforms, Crypto Exchanges, and Prop Firms</strong>. Trusted by over <strong>877,000+ active retail traders</strong> worldwide.
+                High-converting YouTube sponsorships for <strong>Forex Brokers, Binary Platforms, Crypto Exchanges, and Prop Firms</strong>. Trusted by over <strong>878,000+ active retail traders</strong> worldwide.
             </p>
 
             <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
-                <a href="#book-deal" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-darkbg font-extrabold text-sm sm:text-base transition shadow-xl shadow-emerald-500/20 flex items-center justify-center gap-2">
+                <a href="#packages" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-darkbg font-extrabold text-sm sm:text-base transition shadow-xl shadow-emerald-500/20 flex items-center justify-center gap-2">
                     <i data-lucide="rocket" class="w-5 h-5"></i>
-                    Start Direct Deal Now
+                    View Updated Packages
                 </a>
-                <a href="https://www.youtube.com/@tradingchart." target="_blank" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-cardbg hover:bg-slate-800 text-white font-bold text-sm sm:text-base border border-bordercol transition flex items-center justify-center gap-2">
+                <a href="https://youtube.com/@tradingchart.?si=mk59BKU-eLnXN6L8" target="_blank" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-cardbg hover:bg-slate-800 text-white font-bold text-sm sm:text-base border border-bordercol transition flex items-center justify-center gap-2">
                     <i data-lucide="youtube" class="w-5 h-5 text-red-500"></i>
                     Visit YouTube Channel
                 </a>
@@ -101,7 +101,7 @@
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
             <div class="bg-cardbg border border-bordercol rounded-2xl p-5 text-center">
                 <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Subscribers</p>
-                <p class="text-2xl sm:text-4xl font-black text-white">877K+</p>
+                <p class="text-2xl sm:text-4xl font-black text-white">878K+</p>
                 <p class="text-xs text-emerald-400 mt-1 font-medium">Active Traders</p>
             </div>
             <div class="bg-cardbg border border-bordercol rounded-2xl p-5 text-center">
@@ -218,58 +218,115 @@
         </div>
     </section>
 
-    <!-- Fixed Sponsorship Packages -->
-    <section class="py-14 px-4 sm:px-6 max-w-5xl mx-auto">
+    <!-- Fixed Sponsorship Packages (Updated Smart Rates) -->
+    <section id="packages" class="py-14 px-4 sm:px-6 max-w-6xl mx-auto">
         <div class="text-center mb-10">
-            <h3 class="text-2xl sm:text-3xl font-extrabold text-white">Fixed Sponsorship Packages</h3>
-            <p class="text-sm text-slate-400 mt-1">Transparent upfront pricing • 100% Crypto (USDT / BTC / ETH) before production</p>
+            <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 text-xs font-bold uppercase">Brand-Safe Terms</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-white mt-2">Flexible Sponsorship Packages</h3>
+            <p class="text-sm text-slate-400 mt-1">
+                <strong>50% Upfront</strong> to begin production • <strong>50% Upon Unlisted Video Preview</strong> before publishing (USDT / BTC / ETH)
+            </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <!-- Package 1 -->
-            <div class="bg-cardbg border-2 border-emerald-500/60 rounded-2xl p-6 sm:p-8 relative shadow-xl shadow-emerald-950/30">
-                <span class="absolute -top-3 right-6 px-3 py-1 rounded-full bg-emerald-500 text-darkbg text-xs font-black uppercase">Most Popular</span>
-                <h4 class="text-xl font-extrabold text-white">Full Dedicated Long Video</h4>
-                <p class="text-xs text-slate-400 mt-1">Complete 8–12 min review & tutorial dedicated solely to your brand</p>
-                
-                <div class="my-6">
-                    <span class="text-4xl sm:text-5xl font-black text-white">$5,000</span>
-                    <span class="text-sm text-slate-400 font-medium"> / fixed upfront</span>
-                </div>
-
-                <ul class="space-y-3 text-sm text-slate-300 mb-8">
-                    <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> 100% dedicated video spotlighting your platform</li>
-                    <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Pinned top comment with your official tracking link</li>
-                    <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Full description links & custom promo code integration</li>
-                    <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Fast 48–72 hour delivery after payment confirmation</li>
-                </ul>
-
-                <button onclick="selectPackage('Full Dedicated Long Video ($5,000)')" class="w-full py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-darkbg font-extrabold text-sm transition">
-                    Select $5,000 Long Video →
-                </button>
-            </div>
-
-            <!-- Package 2 -->
-            <div class="bg-cardbg border border-bordercol rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+            <!-- Package 1: 1x Dedicated Short -->
+            <div class="bg-cardbg border border-bordercol rounded-2xl p-6 flex flex-col justify-between">
                 <div>
-                    <h4 class="text-xl font-extrabold text-white">Dedicated YouTube Short</h4>
-                    <p class="text-xs text-slate-400 mt-1">High-velocity vertical promo video built for massive reach & clicks</p>
+                    <span class="text-xs font-bold text-slate-400 uppercase">Starter Test</span>
+                    <h4 class="text-lg font-extrabold text-white mt-1">1x Dedicated Short</h4>
+                    <p class="text-xs text-slate-400 mt-1">Viral vertical promo on our main Shorts feed</p>
                     
-                    <div class="my-6">
-                        <span class="text-4xl sm:text-5xl font-black text-white">$2,000</span>
-                        <span class="text-sm text-slate-400 font-medium"> / fixed upfront</span>
+                    <div class="my-5">
+                        <span class="text-3xl sm:text-4xl font-black text-white">$750</span>
+                        <span class="text-xs text-slate-400 font-medium"> / fixed</span>
                     </div>
 
-                    <ul class="space-y-3 text-sm text-slate-300 mb-8">
-                        <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> High-retention vertical promo on our main Shorts feed</li>
-                        <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Pinned comment & description tracking link</li>
-                        <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Custom promo code callout to maximize FTDs</li>
-                        <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Fast 24–48 hour turnaround</li>
+                    <ul class="space-y-2.5 text-xs text-slate-300 mb-6">
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> High-retention vertical promo video</li>
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Pinned comment & description link</li>
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Custom promo code callout</li>
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> 24–48 hour delivery</li>
                     </ul>
                 </div>
 
-                <button onclick="selectPackage('Dedicated Short Video ($2,000)')" class="w-full py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-sm border border-slate-700 transition">
-                    Select $2,000 Short Video →
+                <button onclick="selectPackage('1x Dedicated YouTube Short ($750)')" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs border border-slate-700 transition">
+                    Select $750 Short →
+                </button>
+            </div>
+
+            <!-- Package 2: 3x Shorts Bundle (Best Value) -->
+            <div class="bg-cardbg border-2 border-emerald-500/70 rounded-2xl p-6 relative shadow-xl shadow-emerald-950/30 flex flex-col justify-between">
+                <span class="absolute -top-3 right-4 px-2.5 py-0.5 rounded-full bg-emerald-500 text-darkbg text-[10px] font-black uppercase">Best Value</span>
+                <div>
+                    <span class="text-xs font-bold text-emerald-400 uppercase">High-Reach Bundle</span>
+                    <h4 class="text-lg font-extrabold text-white mt-1">3x Shorts Package</h4>
+                    <p class="text-xs text-slate-400 mt-1">3 dedicated vertical promos ($600/video) for maximum FTDs</p>
+                    
+                    <div class="my-5">
+                        <span class="text-3xl sm:text-4xl font-black text-white">$1,800</span>
+                        <span class="text-xs text-slate-400 font-medium"> / 3 videos</span>
+                    </div>
+
+                    <ul class="space-y-2.5 text-xs text-slate-300 mb-6">
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> 3 separate high-reach YouTube Shorts</li>
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Repeated brand exposure across 10M+ viewers</li>
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Pinned links & promo code on all 3</li>
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Flexible schedule over 1–2 weeks</li>
+                    </ul>
+                </div>
+
+                <button onclick="selectPackage('3x Dedicated Shorts Bundle ($1,800)')" class="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-darkbg font-extrabold text-xs transition">
+                    Select $1,800 Bundle →
+                </button>
+            </div>
+
+            <!-- Package 3: 60-Sec Integrated Shoutout -->
+            <div class="bg-cardbg border border-bordercol rounded-2xl p-6 flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-bold text-amber-400 uppercase">Mid-Roll Ad</span>
+                    <h4 class="text-lg font-extrabold text-white mt-1">60-Sec Shoutout</h4>
+                    <p class="text-xs text-slate-400 mt-1">Dedicated 60s brand integration inside a regular video</p>
+                    
+                    <div class="my-5">
+                        <span class="text-3xl sm:text-4xl font-black text-white">$1,000</span>
+                        <span class="text-xs text-slate-400 font-medium"> / fixed</span>
+                    </div>
+
+                    <ul class="space-y-2.5 text-xs text-slate-300 mb-6">
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> 60-second spotlight inside organic trading video</li>
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> High viewer retention & trust transfer</li>
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Pinned top comment & description link</li>
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> 48–72 hour delivery</li>
+                    </ul>
+                </div>
+
+                <button onclick="selectPackage('60-Sec Integrated Shoutout ($1,000)')" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs border border-slate-700 transition">
+                    Select $1,000 Shoutout →
+                </button>
+            </div>
+
+            <!-- Package 4: Full Dedicated Long Video -->
+            <div class="bg-cardbg border border-bordercol rounded-2xl p-6 flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-bold text-teal-400 uppercase">Deep-Dive Review</span>
+                    <h4 class="text-lg font-extrabold text-white mt-1">Full Dedicated Video</h4>
+                    <p class="text-xs text-slate-400 mt-1">Complete 8–12 min tutorial dedicated solely to your brand</p>
+                    
+                    <div class="my-5">
+                        <span class="text-3xl sm:text-4xl font-black text-white">$2,000</span>
+                        <span class="text-xs text-slate-400 font-medium"> / fixed</span>
+                    </div>
+
+                    <ul class="space-y-2.5 text-xs text-slate-300 mb-6">
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> 100% dedicated 8–12 min walkthrough</li>
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Live platform & feature demonstration</li>
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Pinned comment & full description links</li>
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> 48–72 hour delivery</li>
+                    </ul>
+                </div>
+
+                <button onclick="selectPackage('Full Dedicated Long Video ($2,000)')" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs border border-slate-700 transition">
+                    Select $2,000 Long Video →
                 </button>
             </div>
         </div>
@@ -281,7 +338,7 @@
             <div class="text-center mb-8">
                 <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 text-xs font-bold uppercase">Instant Booking Portal</span>
                 <h3 class="text-2xl sm:text-3xl font-extrabold text-white mt-3">Lock In Your Campaign Slot</h3>
-                <p class="text-sm text-slate-400 mt-1">Fill out the details below to send your campaign request directly to MD Mannan Hosan.</p>
+                <p class="text-sm text-slate-400 mt-1">50% Upfront • 50% Upon Unlisted Video Preview Before Publishing</p>
             </div>
 
             <form id="dealForm" class="space-y-4">
@@ -304,9 +361,10 @@
                     <div>
                         <label class="block text-xs font-semibold text-slate-300 mb-1.5">Select Campaign Package *</label>
                         <select id="packageSelect" class="w-full px-4 py-3 rounded-xl bg-darkbg border border-bordercol text-white text-sm focus:outline-none focus:border-emerald-500">
-                            <option value="Full Dedicated Long Video ($5,000)">Full Dedicated Long Video — $5,000</option>
-                            <option value="Dedicated Short Video ($2,000)">Dedicated Short Video — $2,000</option>
-                            <option value="Bundle Package (Long + Short Video)">Bundle Package (Long + Short)</option>
+                            <option value="3x Dedicated Shorts Bundle ($1,800)">3x Dedicated Shorts Bundle — $1,800 (Best Value)</option>
+                            <option value="1x Dedicated YouTube Short ($750)">1x Dedicated YouTube Short — $750</option>
+                            <option value="60-Sec Integrated Shoutout ($1,000)">60-Sec Integrated Shoutout — $1,000</option>
+                            <option value="Full Dedicated Long Video ($2,000)">Full Dedicated Long Video (8–12 Min) — $2,000</option>
                         </select>
                     </div>
                 </div>
@@ -328,8 +386,45 @@
                 </div>
             </form>
 
+            <!-- Direct Crypto / Binance Pay Section -->
+            <div class="mt-8 pt-6 border-t border-bordercol">
+                <div class="bg-darkbg/90 border border-amber-500/30 rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-6">
+                    <div class="text-center sm:text-left space-y-2">
+                        <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-400 text-[11px] font-bold uppercase">
+                            <i data-lucide="wallet" class="w-3.5 h-3.5"></i>
+                            Instant Crypto Payment
+                        </div>
+                        <h4 class="text-base sm:text-lg font-extrabold text-white">Pay via Binance Pay (Zero Fee)</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Send your 50% deposit directly via Binance Pay ID or scan the QR code with the Binance App.
+                        </p>
+                        <div class="pt-1 flex flex-wrap items-center justify-center sm:justify-start gap-2">
+                            <div class="px-3 py-2 rounded-xl bg-cardbg border border-bordercol text-xs font-mono text-slate-200 flex items-center gap-2">
+                                <span class="text-slate-400">Binance ID:</span>
+                                <strong class="text-amber-400 text-sm">1191555183</strong>
+                                <button type="button" onclick="copyBinanceId()" class="ml-1 text-emerald-400 hover:text-emerald-300 font-sans font-bold flex items-center gap-1">
+                                    <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy
+                                </button>
+                            </div>
+                        </div>
+                        <p class="text-[11px] text-slate-400">Account Name: <strong class="text-white">MD MANNAN HOSAN</strong></p>
+                    </div>
+
+                    <!-- Binance Pay QR Code Box -->
+                    <div class="shrink-0 bg-white p-3 rounded-2xl shadow-lg text-center">
+                        <img 
+                            src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=https://app.binance.com/qr/dplk1191555183" 
+                            onerror="this.src='https://placehold.co/160x160/0E1525/F59E0B?text=Binance+ID%0A1191555183'" 
+                            alt="Binance Pay QR - MD Mannan Hosan" 
+                            class="w-32 h-32 sm:w-36 sm:h-36 mx-auto rounded-lg"
+                        >
+                        <span class="block mt-1.5 text-[10px] font-extrabold text-slate-900 tracking-wide uppercase">Scan with Binance App</span>
+                    </div>
+                </div>
+            </div>
+
             <!-- Direct Contact Bar -->
-            <div class="mt-8 pt-6 border-t border-bordercol flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+            <div class="mt-6 pt-5 border-t border-bordercol flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
                 <div class="flex items-center gap-2">
                     <span>Direct Email:</span>
                     <button onclick="copyEmail()" class="text-white font-semibold hover:text-emerald-400 flex items-center gap-1">
@@ -350,7 +445,7 @@
     <!-- Footer -->
     <footer class="border-t border-bordercol py-8 px-4 text-center text-xs text-slate-500">
         <p class="font-semibold text-slate-400">Trading Chart — Official Brand Partnerships Portal</p>
-        <p class="mt-1">Managed by MD Mannan Hosan • All campaigns require 100% upfront crypto confirmation.</p>
+        <p class="mt-1">Managed by MD Mannan Hosan • Safe Payment Terms: 50% Upfront, 50% Upon Unlisted Video Preview.</p>
     </footer>
 
     <script>
@@ -392,7 +487,7 @@
                          `👤 Contact: ${data.name}\n` +
                          `📩 Email/TG: ${data.handle}\n` +
                          `🎯 Package: ${data.pkg}\n` +
-                         `📝 Notes: ${data.notes || 'Ready to proceed'}`;
+                         `📝 Notes: ${data.notes || 'Ready to start with 50% upfront'}`;
 
             window.open(`https://wa.me/601157073497?text=${encodeURIComponent(text)}`, '_blank');
         }
@@ -407,8 +502,8 @@
                          `Contact Person: ${data.name}\n` +
                          `Email / Telegram: ${data.handle}\n` +
                          `Selected Package: ${data.pkg}\n` +
-                         `Campaign Notes: ${data.notes || 'Ready to proceed'}\n\n` +
-                         `Please share your crypto wallet details (USDT/BTC/ETH) so we can lock in our slot.\n\nBest regards,\n${data.name}`;
+                         `Campaign Notes: ${data.notes || 'Ready to start with 50% upfront'}\n\n` +
+                         `Please share your crypto wallet details (USDT/BTC/ETH) so we can send the 50% deposit and lock in our slot.\n\nBest regards,\n${data.name}`;
 
             window.location.href = `mailto:mdmannanhosan0129@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
         }
@@ -421,6 +516,16 @@
             document.execCommand('copy');
             document.body.removeChild(el);
             showToast('Copied: mdmannanhosan0129@gmail.com');
+        }
+
+        function copyBinanceId() {
+            const el = document.createElement('textarea');
+            el.value = '1191555183';
+            document.body.appendChild(el);
+            el.select();
+            document.execCommand('copy');
+            document.body.removeChild(el);
+            showToast('Copied Binance Pay ID: 1191555183');
         }
     </script>
 </body>
